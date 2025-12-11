@@ -1,0 +1,41 @@
+{
+  "pages": [
+    "pages/index/index",
+    "components/common-title/common-title",
+    "pages/user/user",
+    "pages/classify/classify",
+    "pages/classlist/classlist",
+    "pages/preview/preview"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "oppo商城",
+    "navigationBarBackgroundColor": "#fff",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#9799a5",
+    "selectedColor": "#28B389",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/index/index",
+        "iconPath": "/static/images/tab-home.png",
+        "selectedIconPath": "/static/images/tab-home.png"
+      },
+      {
+        "text": "分类",
+        "pagePath": "pages/classify/classify",
+        "iconPath": "/static/images/tab-cate.png",
+        "selectedIconPath": "/static/images/tab-cate.png"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/user/user",
+        "iconPath": "/static/images/tab-me.png",
+        "selectedIconPath": "/static/images/tab-me.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

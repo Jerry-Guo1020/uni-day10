@@ -1,0 +1,110 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/user/user",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/classify/classify",
+			"style" : 
+			{
+				"navigationBarTitleText" : "分类",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/classlist/classlist",
+			"style" : 
+			{
+				"navigationBarTitleText" : "手机界面"
+				
+			}
+		},
+		{
+			"path" : "pages/preview/preview",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/notice/notice",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/notice/detail",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/picclassify/picclassify",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/picclasslist/picclasslist",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "oppo商城",
+		"navigationBarBackgroundColor": "#fff",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color":"#9799a5",
+		"selectedColor": "#28B389",
+		"list":[
+			{
+			"text":"首页",
+			"pagePath": "pages/index/index",
+			"iconPath": "/static/images/tab-home.png",
+			"selectedIconPath": "/static/images/tab-home.png"
+		},
+		{
+			"text":"分类",
+			"pagePath": "pages/classify/classify",
+			"iconPath": "/static/images/tab-cate.png",
+			"selectedIconPath": "/static/images/tab-cate.png"
+		},
+		{
+			"text":"壁纸分类",
+			"pagePath": "pages/picclassify/picclassify",
+			"iconPath": "/static/images/tab-cate.png",
+			"selectedIconPath": "/static/images/tab-cate.png"
+		},
+		{
+			"text": "我的",
+			"pagePath": "pages/user/user",
+			"iconPath": "/static/images/tab-me.png",
+			"selectedIconPath": "/static/images/tab-me.png"
+		}
+		]
+	},
+	
+	"uniIdRouter": {}
+}
